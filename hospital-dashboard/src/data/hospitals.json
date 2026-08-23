@@ -1,0 +1,167 @@
+[
+  {
+    "hospitalId": "noida-jaypee-128",
+    "name": "Jaypee Hospital",
+    "address": "Sector 128, Wish Town, Noida, Uttar Pradesh 201304",
+    "latitude": 28.5173,
+    "longitude": 77.3697,
+    "phone": "0120-4122222",
+    "hospitalType": "Multi-Super Speciality Tertiary Care",
+    "emergencyAvailable": true,
+    "is24x7": true
+  },
+  {
+    "hospitalId": "noida-fortis-62",
+    "name": "Fortis Hospital Noida",
+    "address": "B-22, Sector 62, Gautam Buddha Nagar, Noida, Uttar Pradesh 201301",
+    "latitude": 28.6189,
+    "longitude": 77.3725,
+    "phone": "0120-4300222",
+    "hospitalType": "Multi-Super Speciality",
+    "emergencyAvailable": true,
+    "is24x7": true
+  },
+  {
+    "hospitalId": "noida-max-19",
+    "name": "Max Multi Speciality Centre, Noida",
+    "address": "A-364, Sector 19, Noida, Uttar Pradesh 201301",
+    "latitude": 28.5779,
+    "longitude": 77.3275,
+    "phone": "0120-6629999",
+    "hospitalType": "Super Speciality Hospital",
+    "emergencyAvailable": true,
+    "is24x7": true
+  },
+  {
+    "hospitalId": "noida-kailash-27",
+    "name": "Kailash Hospital & Heart Institute",
+    "address": "H-33, Sector 27, Noida, Uttar Pradesh 201301",
+    "latitude": 28.5768,
+    "longitude": 77.3364,
+    "phone": "0120-2444444",
+    "hospitalType": "Super Speciality Hospital",
+    "emergencyAvailable": true,
+    "is24x7": true
+  },
+  {
+    "hospitalId": "noida-metro-11",
+    "name": "Metro Hospital and Heart Institute",
+    "address": "L-94, Sector 11, Noida, Uttar Pradesh 201301",
+    "latitude": 28.5956,
+    "longitude": 77.3323,
+    "phone": "0120-4366666",
+    "hospitalType": "Cardiology & Multi-Speciality",
+    "emergencyAvailable": true,
+    "is24x7": true
+  },
+  {
+    "hospitalId": "noida-yatharth-110",
+    "name": "Yatharth Super Speciality Hospital, Sector 110",
+    "address": "Plot No 1, Gejha Road, Sector 110, Noida, Uttar Pradesh 201304",
+    "latitude": 28.5305,
+    "longitude": 77.3792,
+    "phone": "0120-6260000",
+    "hospitalType": "Super Speciality Hospital",
+    "emergencyAvailable": true,
+    "is24x7": true
+  },
+  {
+    "hospitalId": "noida-felix-137",
+    "name": "Felix Hospital",
+    "address": "Plot No 5, Paras Tierea, Sector 137, Noida, Uttar Pradesh 201305",
+    "latitude": 28.5103,
+    "longitude": 77.4045,
+    "phone": "0120-3944444",
+    "hospitalType": "Multi-Speciality Hospital",
+    "emergencyAvailable": true,
+    "is24x7": true
+  },
+  {
+    "hospitalId": "noida-district-39",
+    "name": "District Combined Hospital (Noida District Hospital)",
+    "address": "Sector 39, Noida, Uttar Pradesh 201301",
+    "latitude": 28.567,
+    "longitude": 77.3524,
+    "phone": "0120-2575678",
+    "hospitalType": "Government District Hospital",
+    "emergencyAvailable": true,
+    "is24x7": true
+  },
+  {
+    "hospitalId": "noida-surabhi-35",
+    "name": "Surabhi Hospital",
+    "address": "Morna, Sector 35, Noida, Uttar Pradesh 201301",
+    "latitude": 28.5833,
+    "longitude": 77.3488,
+    "phone": "0120-2500003",
+    "hospitalType": "Multi-Speciality Hospital",
+    "emergencyAvailable": true,
+    "is24x7": true
+  },
+  {
+    "hospitalId": "noida-motherland-119",
+    "name": "Motherland Hospital",
+    "address": "NH-01, Sector 119, Noida, Uttar Pradesh 201307",
+    "latitude": 28.5938,
+    "longitude": 77.4067,
+    "phone": "0120-4100410",
+    "hospitalType": "Multi-Speciality & Trauma Centre",
+    "emergencyAvailable": true,
+    "is24x7": true
+  },
+  {
+    "hospitalId": "noida-apollo-26",
+    "name": "Apollo Hospitals Noida",
+    "address": "E-2, Sector 26, Noida, Uttar Pradesh 201301",
+    "latitude": 28.5796,
+    "longitude": 77.3325,
+    "phone": "0120-4012000",
+    "hospitalType": "Multi-Speciality Hospital",
+    "emergencyAvailable": true,
+    "is24x7": true
+  },
+  {
+    "hospitalId": "noida-prakash-33",
+    "name": "Prakash Hospital",
+    "address": "D-12, 12A, 12B, Sector 33, Noida, Uttar Pradesh 201301",
+    "latitude": 28.5841,
+    "longitude": 77.3542,
+    "phone": "0120-2505264",
+    "hospitalType": "Multi-Speciality Hospital",
+    "emergencyAvailable": true,
+    "is24x7": true
+  },
+  {
+    "hospitalId": "noida-yatharth-128",
+    "name": "Yatharth Super Speciality Hospital, Sector 128",
+    "address": "Jaypee Greens, Sector 128, Noida, Uttar Pradesh 201304",
+    "latitude": 28.5218,
+    "longitude": 77.3712,
+    "phone": "0120-6260010",
+    "hospitalType": "Super Speciality Hospital",
+    "emergencyAvailable": true,
+    "is24x7": true
+  },
+  {
+    "hospitalId": "noida-neo-50",
+    "name": "Neo Hospital",
+    "address": "D-Block, Sector 50, Noida, Uttar Pradesh 201301",
+    "latitude": 28.5732,
+    "longitude": 77.3705,
+    "phone": "0120-4880000",
+    "hospitalType": "Multi-Speciality Hospital",
+    "emergencyAvailable": true,
+    "is24x7": true
+  },
+  {
+    "hospitalId": "noida-surbhi-express",
+    "name": "Surbhi Hospital & Trauma Centre",
+    "address": "Near Expressway, Sector 132, Noida, Uttar Pradesh 201304",
+    "latitude": 28.5085,
+    "longitude": 77.3812,
+    "phone": "0120-2977777",
+    "hospitalType": "Trauma & Multi-Speciality",
+    "emergencyAvailable": true,
+    "is24x7": true
+  }
+]

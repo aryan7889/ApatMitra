@@ -1,0 +1,35 @@
+# Node
+node_modules/
+.next/
+out/
+build/
+dist/
+
+# Android/Gradle
+.gradle/
+app/build/
+build/
+local.properties
+.idea/
+*.iml
+*.class
+*.apk
+*.ap_
+
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+venv/
+env/
+.env
+
+# Scratch and Logs
+scratch/
+AapatMitra_Architecture_Flow.pdf
+AapatMitra_Pitch_Deck.pdf
+generate_pdf.py
+generate_pdf2.py
+generate_pitch.py

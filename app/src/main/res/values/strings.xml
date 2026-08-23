@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">AapatMitra</string>
+    <string name="app_name_citizen">AapatMitra</string>
+    <string name="app_name_driver">AapatMitra Driver</string>
+</resources>
